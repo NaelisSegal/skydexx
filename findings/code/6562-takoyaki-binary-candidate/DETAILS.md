@@ -24,7 +24,7 @@ Real asteroids are not spheres, which may be why the dips are a little shallower
 
 **Between the dips** the light is not perfectly flat. It rises and falls gently by about 0.02 mag, which can be seen in the figure. A slightly stretched companion that keeps one face towards the larger body could do this, but we have not tested that.
 
-**Why not one rock?** The deep dip lasts 3.7 hours from start to finish, averaged over the TESS 2018 run. A smooth single rock turning in 31.2 hours would take about 15.6. For any shape without hollows, if brightness follows the area we see, the shortest possible dip is 7.2 hours for a 25% loss and 8.2 hours for 32%. Deep hollows that cast shadows could make it shorter. Two touching lobes would overlap from our view nearly all the time, and would show no separate fast signal.
+**Why not one rock?** The deep dip lasts 3.7 hours from start to finish, averaged over the TESS 2018 run. A smooth single rock turning in 31.2 hours would take about 15.6 (the dashed line in the figure). For any shape without hollows, if brightness follows the area we see, the shortest possible dip is 7.2 hours for a 25% loss and 8.2 hours for 32%. Deep hollows that cast shadows could make it shorter. Two touching lobes would overlap from our view nearly all the time, and would show no separate fast signal.
 
 **Sizes.** NEOWISE measured 3.8 +/- 0.2 km for both together. With equal surfaces that makes them about 3.5 and 1.6 km across.
 

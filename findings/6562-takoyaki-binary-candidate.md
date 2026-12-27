@@ -10,7 +10,7 @@ moving: true
 discoverer: "Naelis (@NaelisSegal)"
 discovered_date: "2026-12-27"
 viewer: "figure"
-images: {"figure": "findings/assets/6562-takoyaki-binary-candidate/figure.png", "figure_caption": "Top: TESS brightness over one lap. Bottom: 3,606 readings the orbit never used, against its prediction."}
+images: {"figure": "findings/assets/6562-takoyaki-binary-candidate/figure.png", "figure_caption": "Top: TESS brightness over one lap, against one smooth rock. Bottom: 3,606 readings the orbit never used, against its prediction."}
 viewer_data: {}
 identifiers: ["6562", "6562 Takoyaki", "1991 VR3"]
 summary_rows: [{"label": "orbit", "value": "31.1914 +/- 0.0001 h"}, {"label": "reference deep dip", "value": "24 August 2028, 05:44 UT, +/- 0.5 h"}, {"label": "dips, TESS 2018", "value": "0.42 and 0.21 mag (second reduction: 0.31 and 0.21)"}, {"label": "sizes", "value": "about 3.5 and 1.6 km (from NEOWISE, 3.8 km for both together, and equal surfaces)"}, {"label": "separation", "value": "about 4.1 to 4.7 primary radii"}, {"label": "fast signal", "value": "2.28 h, 0.06 mag, matched by 0 of 1,000 shuffles"}, {"label": "next good view", "value": "mid-July to August 2028, V about 16.5-17"}]
@@ -31,7 +31,7 @@ About one small asteroid in seven has a moon, both near Earth (Pravec & Harris 2
 We fitted two orbiting spheres to TESS and ZTF brightness data, then tested the result on Gaia and Minor Planet Center readings it had never used. As controls, we tried 145 wrong timings for the dips and shuffled the data behind the fast signal 1,000 times.
 
 ## Results
-- **The dips are too short for one rock.** The deep one lasts 3.7 hours from start to finish. A single rock would need at least 7, unless it has deep hollows. The deep dip is also more than the companion alone could block; its shadow on the larger body adds the rest.
+- **The dips are too short for one rock.** The deep one lasts 3.7 hours from start to finish. A smooth single rock would take about 15.6. The deep dip is also more than the companion alone could block; its shadow on the larger body adds the rest.
 - **Something spins much faster.** Between the dips, the 2018 TESS light also rises and falls every 2.28 hours, far too fast for a body that turns once in 31. We shuffled the data 1,000 times, and chance never made a pattern nearly as strong.
 - **The dips keep time.** Of 3,606 unused readings from 2000 to 2026, 956 fall in a predicted dip, and they fade on schedule. None of the wrong timings did as well. This shows the dips repeat, not what causes them.
 
