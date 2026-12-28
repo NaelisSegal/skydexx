@@ -23,7 +23,7 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Play two almost identical notes together and the sound slowly swells and fades. This star did the same with its light while Kepler watched, on a steady 1,002-day beat. When TESS looked again, the light had dropped far below anything that beat can produce. At least one of the two notes has changed.
+When two pulses have almost the same rhythm, they drift in and out of step, and together they slowly grow and fade. This star did that while Kepler watched, on a steady 1,002-day beat. When TESS looked again, the pulsing had dropped far below anything that beat can produce. At least one of the two pulses has changed.
 
 ## Introduction
 Pulsating stars often seem to grow or fade when nothing has really changed, because two close pulses are drifting in and out of step. Bowman et al. (2016) studied 983 Kepler stars and found two where such a pair explained the changes. KIC 8246833 is one of them. TESS lets us test whether the pair really stayed steady.
