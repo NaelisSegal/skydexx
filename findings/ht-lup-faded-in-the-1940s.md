@@ -1,7 +1,7 @@
 ---
 id: ht-lup-faded-in-the-1940s
 name: "HT Lup: a calm young star that faded ninefold in the 1940s"
-short_description: "Old photographs from three observatories show it dimming while the cloud beside it kept glowing, so dust probably blocked our view"
+short_description: "Old photos from three observatories show it dim while the cloud beside it kept glowing, so dust probably hid it"
 claim: "On Harvard plates the young star HT Lup faded from blue magnitude 11.4 to 13.8, about ninefold, between the late 1930s and 1948. Bamberg plates show it at about 12.1 in 1963 to 1966 and close to normal by 1974 to 1975. The reflection nebula it lights changed by about 0.3 magnitudes or less during the fade, so dust blocking our line of sight is the likeliest cause, which is an inference."
 claim_type: new archival behaviour of a known variable star
 kind: variable star
